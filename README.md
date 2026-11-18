@@ -1,181 +1,81 @@
 <div align="center">
 
-# 🔐 Sobiya Vhora | Cybersecurity Specialist 👨‍💻
+<a href="https://sobiyamariyam.github.io/">
+  <img src="https://raw.githubusercontent.com/SobiyaMariyam/SobiyaMariyam.github.io/main/assets/sv-favicon-256.png" alt="SV monogram" width="76" />
+</a>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&pause=1000&color=00FF41&center=true&vcentered=true&width=800&height=70&lines=Welcome+to+my+Digital+Fortress;Cybersecurity+Specialist+%7C+Ethical+Hacker;Protecting+the+Digital+World;One+Vulnerability+at+a+Time" alt="Typing SVG" />
+# Hey, I'm Sobiya Vhora.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=CYBER%20SECURITY&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Defending%20Digital%20Frontiers&descAlignY=60&descAlign=50" />
+**Junior Cybersecurity Engineer · OT/ICS & Energy Systems · Software Engineering · Applied AI**
 
-</div>
+I build and validate software for industrial and energy environments, while exploring how AI can solve practical problems.
 
----
+<a href="https://sobiyamariyam.github.io/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/sobiya-vhora-386b12275/"><strong>LinkedIn ↗</strong></a> &nbsp;·&nbsp;
+<a href="mailto:sobiyasamim8605@gmail.com"><strong>Email ↗</strong></a> &nbsp;·&nbsp;
+<a href="https://sobiyamariyam.github.io/assets/Sobiya_Vhora_Canadian_Technical_Resume.pdf"><strong>Resume ↓</strong></a>
 
-## 🔥 Security Specialist Profile
-
-```python
-class CyberSecuritySpecialist:
-    def __init__(self):
-        self.name = "Sobiya Vhora"
-        self.role = "Cybersecurity Analyst"
-        self.current_work = {
-            "position": "SOC Analyst Level II",
-            "company": "CyberDefense Corp",
-            "responsibilities": [
-                "🔍 Threat Hunting & Analysis",
-                "🚨 Incident Response Management", 
-                "🛡️ Security Monitoring (SIEM/SOAR)",
-                "📊 Risk Assessment & Reporting",
-                "🔒 Vulnerability Management"
-            ]
-        }
-        self.specializations = [
-            "Penetration Testing",
-            "Digital Forensics", 
-            "Malware Analysis",
-            "Network Security",
-            "Cloud Security (AWS/Azure)"
-        ]
-        self.current_projects = [
-            "Building Custom SIEM Rules",
-            "Automated Threat Intelligence Platform",
-            "Red Team Simulation Tools"
-        ]
-        
-    def daily_routine(self):
-        return [
-            "☕ Coffee + Threat Intelligence Briefing",
-            "🔍 Hunt for Advanced Persistent Threats", 
-            "📈 Analyze Security Metrics & KPIs",
-            "🛠️ Develop Security Automation Scripts",
-            "📚 Study Latest CVEs & Attack Vectors"
-        ]
-```
-
----
-
-## 🛡️ Cybersecurity Arsenal
-
-<div align="center">
-
-### 🔧 Security Tools & Frameworks
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
-
-### 🛠️ SIEM & Monitoring
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Elastic](https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white)
-![IBM QRadar](https://img.shields.io/badge/IBM_QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-
-### ☁️ Cloud Security
-![AWS Security](https://img.shields.io/badge/AWS_Security-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure Security](https://img.shields.io/badge/Azure_Security-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Google Cloud Security](https://img.shields.io/badge/GCP_Security-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-
-### 💻 Programming & Scripting
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://raw.githubusercontent.com/SobiyaMariyam/SobiyaMariyam.github.io/main/assets/sobiya-formal.webp" alt="Sobiya Vhora in formal professional attire" width="185" />
 
 </div>
 
 ---
 
-## 📊 Security Analytics Dashboard
+### About me
 
-<div align="center">
+- **Currently:** Junior Cybersecurity Engineer at **PowerProfs**, contributing to energy-sector software and cybersecurity engineering. Joined as an intern in **December 2025** and transitioned to a full-time role in **June 2026**.
+- **Next chapter:** Incoming **Master of Engineering** student in Electrical and Computer Engineering, **Software Engineering specialization**, at the **University of Calgary** (Winter 2027).
+- **Education:** B.Tech in Information Technology, **Birla Vishvakarma Mahavidyalaya** (2026) · **CPI 8.65/10**.
+- **Research:** Co-author of *SignSync.AI: A Real-Time Sign Language Detection System* (2025).
+- **Interested in:** OT/ICS security, secure software, industrial anomaly detection, and AI-enabled cyber-physical systems.
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SobiyaMariyam&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0a0a&title_color=00ff41&text_color=00ff41&icon_color=ff6b6b&ring_color=00ff41"/>
+### Engineering focus
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SobiyaMariyam&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=00ff41&text_color=00ff41"/>
+| Area | Experience and interests |
+| --- | --- |
+| **Energy & OT/ICS** | IEC 61850, IEEE 1588 PTP, synchrophasor systems (PMU/PDC), asset inventory and industrial network monitoring |
+| **Security engineering** | Deep packet inspection, IDS concepts, anomalies, security rules, log management and MITRE ATT&CK for ICS |
+| **Standards** | Currently learning and applying **IEC 62443** concepts |
+| **Application engineering** | Linux, C/C++, Python, React/Vite, Qt, Git, Docker/Podman, testing and documentation |
+| **Applied AI** | Computer vision, OpenCV, MediaPipe, TensorFlow, model experimentation and data visualization |
 
-</div>
+At PowerProfs, my work also involves general application-management and licensing-related workflows. **Employer implementation details and private code are intentionally not shared here.**
 
-<div align="center">
+### Featured research & academic work
 
-### ⚡ Threat Detection Streak
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SobiyaMariyam&theme=dark&hide_border=true&background=0a0a0a&stroke=00ff41&ring=00ff41&fire=ff6b6b&currStreakNum=00ff41&sideNums=00ff41&currStreakLabel=00ff41&sideLabels=00ff41&dates=00ff41" alt="GitHub Streak Stats" />
+**[SignSync.AI — Real-Time Sign Language Detection](https://www.academia.edu/144594223/SignSync_AI_A_Real_Time_Sign_Language_Detection_System)** · 2025  
+Co-developed a gesture-recognition application using **OpenCV, MediaPipe and TensorFlow**. Co-authored the paper published in *Hinweis Science and Engineering*, **2(1), 91–96**.
 
-</div>
+**AI CaliPros — Vision-Based Industrial Measurement** · 2025  
+Six-month, seventh-semester academic project developed through **BVM DM Labs**. Worked on **YOLO-based object detection, image annotation, measurement and calibration**. Recognized with a **Best Project Award** by BVM's Information Technology department. *Source repository is private; a project overview is available on my portfolio.*
 
----
+### Selected public projects
 
-## 🚨 Threat Intelligence Feed
+| Project | Repository activity | What it demonstrates |
+| --- | --- | --- |
+| [Trendlytics — Social Media Analytics](https://github.com/SobiyaMariyam/Trendlytics-SOCIAL_MEDIA_ANALYSIS) | Feb–Mar 2025 | Data-driven dashboards and web interfaces |
+| [File Integrity Checker](https://github.com/SobiyaMariyam/FILE-INTEGRITY-CHECKER) | Dec 2024–Jan 2025 | Python, hashing and file-change detection |
+| [Advanced Encryption Tool](https://github.com/SobiyaMariyam/ADVANCED-ENCRYPTION-TOOL) | Jan 2025 | Encryption-focused Python application |
+| [Penetration Testing Toolkit](https://github.com/SobiyaMariyam/PENETRATION-TESTING-TOOLKIT) | Jan 2025 | Authorized security-lab tooling and port scanning |
+| [SQL Injection Scanner](https://github.com/SobiyaMariyam/SQLInjection-scanner) | Jan–Apr 2025 | Web-security testing concepts |
+| [Spotify R Dashboard](https://github.com/SobiyaMariyam/Spotify-R-Dashboard) | Dec 2024 | Data visualization with R |
+| [Scientific Calculator](https://github.com/SobiyaMariyam/ScientificCalcy) | Dec 2024 | Java GUI development |
 
-<div align="center">
+*Project dates above describe visible GitHub repository activity, not necessarily the entire development period.*
 
-```mermaid
-graph TB
-    A[🔍 Threat Intelligence] --> B[CVE Analysis]
-    A --> C[IOC Collection]
-    A --> D[TTPs Mapping]
-    
-    B --> E[🎯 Vulnerability Assessment]
-    C --> F[🚨 Real-time Monitoring]
-    D --> G[🛡️ Defense Strategy]
-    
-    E --> H[📊 Risk Scoring]
-    F --> I[⚠️ Alert Generation] 
-    G --> J[🔧 Mitigation Plans]
-    
-    H --> K[📈 Security Metrics]
-    I --> L[🚀 Incident Response]
-    J --> M[✅ Threat Neutralized]
-    
-    style A fill:#ff6b6b,stroke:#fff,stroke-width:2px,color:#fff
-    style K fill:#00ff41,stroke:#fff,stroke-width:2px,color:#000
-    style L fill:#00ff41,stroke:#fff,stroke-width:2px,color:#000
-    style M fill:#00ff41,stroke:#fff,stroke-width:2px,color:#000
-```
+### Leadership
 
-</div>
-
----
-## 🔒 Security Mindset
-
-<div align="center">
-
-| 🛡️ Defense | 🎯 Offense | 📊 Analysis | 🤖 Automation |
-|:---:|:---:|:---:|:---:|
-| Think like an attacker | Red team exercises | Data-driven decisions | Script everything |
-| Defense in depth | Vulnerability research | Pattern recognition | AI-powered detection |
-| Zero trust architecture | Exploit development | Threat modeling | SOAR playbooks |
-| Incident response | Social engineering | Risk assessment | Custom tools |
-
-</div>
-
----
-
-## 🌐 Cyber Threat Landscape
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SobiyaMariyam&bg_color=0a0a0a&color=00ff41&line=ff6b6b&point=00ff41&area=true&hide_border=true&title_color=00ff41" alt="Security Activity Graph" />
-
-</div>
-
----
-## 🚨 Threat Intelligence Quote
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=In%20cybersecurity,%20the%20only%20constant%20is%20change.%20Adapt%20or%20be%20compromised.&author=Sobiya%20Vhora" alt="Security Quote" />
-
-</div>
+**Tech Leader & Vice Chairperson — BVM Machine Learning Club**  
+Supported AI/ML learning through workshops, peer mentoring, technical sessions and student collaboration.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=footer&text=STAY%20SECURE&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=75&desc=The%20Digital%20Guardian%20Never%20Sleeps&descAlignY=90&descAlign=50"/>
+**Open to part-time technical roles, applied research collaboration and software/cybersecurity opportunities in Calgary from Winter 2027.**
 
-### 🔐 "Security is not a product, but a process" - Bruce Schneier
+[**Explore my full portfolio →**](https://sobiyamariyam.github.io/)
+
+<sub>Built around public work and verified experience. No proprietary PowerProfs information or private repository code is included.</sub>
 
 </div>
-
----

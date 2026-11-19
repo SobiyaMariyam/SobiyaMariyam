@@ -102,6 +102,8 @@ Master of Engineering — Electrical & Computer Engineering, Software Engineerin
 **Birla Vishvakarma Mahavidyalaya** · *2022–2026*  
 Bachelor of Technology — Information Technology · **CPI 8.65/10**
 
+**English proficiency:** IELTS Academic — Overall Band **7.0** (CEFR **C1**), June 2026.
+
 **BVM Machine Learning Club** · Tech Leader / Vice Chairperson  
 Workshops, technical sessions and peer mentoring.
 

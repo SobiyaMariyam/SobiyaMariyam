@@ -4,7 +4,7 @@
 
 # SOBIYA VHORA
 
-### Cybersecurity Engineer · Energy Systems · Software Engineering · Applied AI
+### OT Cybersecurity · Industrial IoT · Software Engineering · Applied AI
 
 **Securing industrial systems. Building reliable software. Exploring intelligent technologies.**
 
@@ -16,19 +16,19 @@
 
 ## 01 / About
 
-I'm **Sobiya**, a Junior Cybersecurity Engineer working in the **energy technology domain at PowerProfs**. My work bridges industrial communications, secure software, monitoring, testing and application engineering.
+I'm **Sobiya**, a Junior Cybersecurity Engineer at **PowerProfs**, with hands-on experience in energy-sector operational technology (OT). My work bridges industrial communications, network monitoring, secure software and application engineering. I'm interested in applying these transferable skills to Industrial IoT, manufacturing, smart infrastructure and other connected systems.
 
 I'm also an incoming **MEng student in Electrical & Computer Engineering (Software Engineering specialization)** at the **University of Calgary**, starting **Winter 2027**.
 
 My professional interests bring together **OT/ICS security**, **cyber-physical systems**, and **AI-assisted detection**.
 
-> **Current direction:** Energy-sector cybersecurity × reliable software × applied AI
+> **Current direction:** OT/IoT security × industrial networks × reliable software × applied AI
 
 ## 02 / Engineering toolkit
 
 | Focus | Technologies and domain knowledge |
 | :-- | :-- |
-| **Industrial & energy systems** | IEC 61850 · IEEE 1588 PTP · Synchrophasors (PMU/PDC) · Asset inventory |
+| **OT / Industrial IoT** | Industrial communications · Network monitoring · Asset inventory · IEC 61850, IEEE 1588 PTP and PMU/PDC (energy-domain experience) |
 | **Security engineering** | DPI / IDS · Anomaly analysis · Security rules · MITRE ATT&CK for ICS · IEC 62443 (in progress) |
 | **Software & infrastructure** | C/C++ · Python · Linux · Git · Docker/Podman · Qt · React/Vite |
 | **Application workflows** | Logging · Licensing · Application management · Testing · Technical documentation |
@@ -117,6 +117,6 @@ Open to **research collaboration**, **part-time technical roles**, and **softwar
 
 [**VISIT PORTFOLIO ↗**](https://sobiyamariyam.github.io/) &nbsp;&nbsp; [**GET IN TOUCH ↗**](mailto:sobiyasamim8605@gmail.com)
 
-<sub>Energy systems · Security · Software · AI</sub>
+<sub>Operational Technology · Industrial IoT · Security · Software · AI</sub>
 
 </div>
